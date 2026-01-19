@@ -1,6 +1,6 @@
 package com.mebae.diparitor.model.domain.genetic;
 
-import com.mebae.diparitor.model.domain.fitness.FitnessScoreEvaluator;
+import com.mebae.diparitor.model.domain.genetic.fitness.FitnessScoreEvaluator;
 import com.mebae.diparitor.model.domain.genetic.mutation.Tournament;
 import io.github.cdimascio.dotenv.Dotenv;
 

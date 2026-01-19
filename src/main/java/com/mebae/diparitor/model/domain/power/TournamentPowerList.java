@@ -1,11 +1,9 @@
 package com.mebae.diparitor.model.domain.power;
 
-import com.mebae.diparitor.model.domain.fitness.PowerBalanceEvaluator;
+import com.mebae.diparitor.model.domain.genetic.fitness.PowerBalanceEvaluator;
 
 import java.util.*;
 import java.util.stream.Collectors;
-
-import static com.mebae.diparitor.model.domain.fitness.PowerBalanceEvaluator.evaluatePowerBalance;
 
 // TODO Javadoc - Liste des pouvoirs du tournois, garde le même ordre
 public sealed interface TournamentPowerList permits TournamentPowerList.PowerListWithDifficulty, TournamentPowerList.PowerListWithoutDifficulty {

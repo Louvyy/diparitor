@@ -1,6 +1,6 @@
 package com.mebae.diparitor.model.domain.genetic.mutation;
 
-import com.mebae.diparitor.model.domain.fitness.PowerBalanceEvaluator;
+import com.mebae.diparitor.model.domain.genetic.fitness.PowerBalanceEvaluator;
 import com.mebae.diparitor.model.domain.power.Power;
 
 import java.util.*;
@@ -91,14 +91,6 @@ public final class Tournament {
     newMatchList.set(index1, match1);
     return new Tournament(powerCount, participationCount, newMatchList, powerBalanceEvaluator);
   }
-
-//  /**
-//   *
-//   * @return true if all matchs are individually viable
-//   */
-//  public boolean isViable() {
-//    return matchList.stream().allMatch(Match::isViable);
-//  }
 
   public Map<String, List<Power>> computePlayerPowerList() {
     return matchList.stream().flatMap(match -> match.computePairings().stream())

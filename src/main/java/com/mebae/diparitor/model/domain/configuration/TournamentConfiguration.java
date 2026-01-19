@@ -1,6 +1,6 @@
 package com.mebae.diparitor.model.domain.configuration;
 
-import com.mebae.diparitor.model.domain.fitness.PowerBalanceEvaluator;
+import com.mebae.diparitor.model.domain.genetic.fitness.PowerBalanceEvaluator;
 import com.mebae.diparitor.model.domain.power.TournamentPowerList;
 
 import java.util.Map;

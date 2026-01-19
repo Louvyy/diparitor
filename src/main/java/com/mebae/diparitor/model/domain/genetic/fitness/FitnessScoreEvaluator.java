@@ -1,4 +1,4 @@
-package com.mebae.diparitor.model.domain.fitness;
+package com.mebae.diparitor.model.domain.genetic.fitness;
 
 import com.mebae.diparitor.model.domain.genetic.mutation.Tournament;
 
