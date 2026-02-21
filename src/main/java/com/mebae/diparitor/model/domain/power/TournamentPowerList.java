@@ -51,7 +51,7 @@ public sealed interface TournamentPowerList permits TournamentPowerList.PowerLis
 
     @Override
     public PowerBalanceEvaluator powerBalanceEvaluator() {
-      return PowerBalanceEvaluator::evaluatePowerBalance;
+      return PowerBalanceEvaluator.evaluatePowerBalance;
     }
   }
 
@@ -80,7 +80,7 @@ public sealed interface TournamentPowerList permits TournamentPowerList.PowerLis
 
     @Override
     public PowerBalanceEvaluator powerBalanceEvaluator() {
-      return _ -> 0.0;
+      return PowerBalanceEvaluator.evaluateNoPowerDifficulty;
     }
   }
 }

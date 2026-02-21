@@ -11,10 +11,12 @@ import static com.mebae.diparitor.utils.DoubleUtils.computeVariance;
 public interface PowerBalanceEvaluator {
   double evaluate(Map<String, List<Power>> playerPowerList);
 
-  static double evaluatePowerBalance(Map<String, List<Power>> playerPowerList) {
+  PowerBalanceEvaluator evaluatePowerBalance = (Map<String, List<Power>> playerPowerList) -> {
     var averagePowerDifficultyByPlayer = averagePowerDifficultyByPlayer(playerPowerList);
     return computeVariance(averagePowerDifficultyByPlayer);
-  }
+  };
+
+  PowerBalanceEvaluator evaluateNoPowerDifficulty = (Map<String, List<Power>> playerPowerList) -> 0.0;
 
   private static List<Double> averagePowerDifficultyByPlayer(
     Map<String, List<Power>> playerPowerList) {
