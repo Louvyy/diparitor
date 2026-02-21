@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mebae.diparitor.view.javafx.center.PairingView">
+    <Label fx:id="tournamentPairingLabel">
+        <font><Font name="Consolas" size="12" /></font>
+    </Label>
+</VBox>

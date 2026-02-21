@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.mebae.diparitor.view.javafx.center.ConfigView">
+    <Button fx:id="submitTournamentConfigurationButton" onAction="#clickStartPairing" text="Start Pairing" />
+</VBox>

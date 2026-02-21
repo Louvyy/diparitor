@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:id="borderPane"
+            fx:controller="com.mebae.diparitor.view.javafx.MainView">
+    <bottom>
+        <Label text="BOTTOM" BorderPane.alignment="CENTER"/>
+    </bottom>
+    <left>
+        <Label text="LEFT" BorderPane.alignment="CENTER"/>
+    </left>
+    <right>
+        <Label text="RIGHT" BorderPane.alignment="CENTER"/>
+    </right>
+    <top>
+        <Label text="TOP" BorderPane.alignment="CENTER"/>
+    </top>
+</BorderPane>
